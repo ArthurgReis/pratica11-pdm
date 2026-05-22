@@ -3,35 +3,40 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/insert"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical">
-    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="match_parent">
+    
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="200dp"
+        android:layout_height="wrap_content"
         android:orientation="vertical"
-        app:layout_constraintTop_toTopOf="parent"
+        android:padding="16dp"
         app:layout_constraintBottom_toBottomOf="parent"
-        android:padding="16dp">
-
-        <EditText android:id="@+id/edtDescricao"
-            android:hint="Descrição da Tarefa"
+        app:layout_constraintTop_toTopOf="parent">
+        
+        <EditText
+            android:id="@+id/edtDescricao"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
-
-        <EditText android:id="@+id/edtResponsavel"
-            android:hint="Responsável"
+            android:layout_height="wrap_content"
+            android:hint="Descrição da Tarefa" />
+            
+        <EditText
+            android:id="@+id/edtResponsavel"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
-
-        <EditText android:id="@+id/edtStatus"
-            android:inputType="number"
-            android:hint="Status da tarefa"
+            android:layout_height="wrap_content"
+            android:hint="Responsável" />
+            
+        <EditText
+            android:id="@+id/edtStatus"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content"
+            android:hint="Status (0 a 100)"
+            android:inputType="number" />
+            
         <Button
             android:id="@+id/btnSalvar"
-            android:text="Salvar Tarefa"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content"
+            android:text="Salvar Tarefa" />
+            
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
